@@ -10,34 +10,34 @@ infinote is a clone of Evernote, the popular web-based note-taking platform. It 
 * Signing up requires an email and a valid password. Failure to provide either will result in specific errors. (user auth)
 
 ## 3. Notes (2 days)
-*Users can create new notes (possibly of differing types) through use of either the nav bar link and the user homepage link.
-*Notes will take an optional title, which will also become the title for the note when seen elsewhere on the page. 
-*Writing a note gives user access to tools such as text-fonts, text-size, text-color.
-*Alongside the current note, the user can view previous notes, as well as the note being written in real time.
+* Users can create new notes (possibly of differing types) through use of either the nav bar link and the user homepage link.
+* Notes will take an optional title, which will also become the title for the note when seen elsewhere on the page. 
+* Writing a note gives user access to tools such as text-fonts, text-size, text-color.
+* Alongside the current note, the user can view previous notes, as well as the note being written in real time.
 
 ## 4. Additional Note Features (2 days)
-*Notes can be sorted by date created, or can take an optional tag and be grouped by tag
-*Upon returning to the user homepage, the note will appear in a recent notes row. 
-*Changes in notes occur without prompting the user (every x seconds).
-*Users may choose to insert media into their notes. 
-*Users may choose templates or note types which are pre-populated based on their selections.
+* Notes can be sorted by date created, or can take an optional tag and be grouped by tag
+* Upon returning to the user homepage, the note will appear in a recent notes row. 
+* Changes in notes occur without prompting the user (every x seconds).
+* Users may choose to insert media into their notes. 
+* Users may choose templates or note types which are pre-populated based on their selections.
 
 ## 5. Search (2 days)
-*Users can search for notes by title or tags, with suggested results based on user input becoming available. 
-*Suggested results are clickable and render the clicked note into the window.
+* Users can search for notes by title or tags, with suggested results based on user input becoming available. 
+* Suggested results are clickable and render the clicked note into the window.
 
 ## 6. Nav Bar and Additional Functionality (1 days)
-*Add further functionality to nav bar including ability to group notes by notebook or favorite notes. 
-*Ability to delete notes, update their account information, etc.
-*Ability to create tags, show current tags for notes.
-*Embed search bar within nav bar.
+* Add further functionality to nav bar including ability to group notes by notebook or favorite notes. 
+* Ability to delete notes, update their account information, etc.
+* Ability to create tags, show current tags for notes.
+* Embed search bar within nav bar.
 
 ## 7. Production README (0.5 days)
 
 ## Bonus
-*Ability to share with other users (prompting for user email).
-*Ability to change size of notes to take up entire screen vs only one side (with list of notes on other side).
-*New user introduction to functionality.
+* Ability to share with other users (prompting for user email).
+* Ability to change size of notes to take up entire screen vs only one side (with list of notes on other side).
+* New user introduction to functionality.
 
 
 
