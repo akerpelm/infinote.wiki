@@ -1,1 +1,3 @@
-Welcome to the infiote wiki!
+Welcome to the infinote wiki! 
+
+[MVP List](MVP List)
