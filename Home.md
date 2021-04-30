@@ -3,3 +3,5 @@
 ## Design Docs
 
 * [MVP List](https://github.com/akerpelm/infinote/wiki/MVP-List)
+
+* [Schema](https://github.com/akerpelm/infinote/wiki/Schema)
