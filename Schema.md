@@ -13,4 +13,4 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 * Associations:
-** Test
+> * Test
