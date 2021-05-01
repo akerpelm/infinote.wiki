@@ -2,7 +2,7 @@
 
 ### `users`
 
-| Syntax      | Description |
+| column name | data type|
 | ----------- | ----------- |
 | Header      | Title       |
 | Paragraph   | Text        |
