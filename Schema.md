@@ -4,5 +4,8 @@
 
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
-| Header      | Title       |
-| Paragraph   | Text        |
+| `id`| integer | not null, primary key |
+| `id`| integer | not null, primary key |
+| `id`| integer | not null, primary key |
+| `id`| integer | not null, primary key |
+| `id`| integer | not null, primary key |
