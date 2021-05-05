@@ -57,9 +57,19 @@ notes: {
   author_id: 12,
   notebook_id: 4,
   created: 'Yesterday'
+ }
  },
-  
-
+notebooks: {
+ 2: {
+  id: 2,
+  name: "Things I Need to Do Freshman Year",
+  author_id: 92
+ },
+ 4: {
+  id: 4,
+  name: "Mascot Ideas",
+  author_id: 28
+ }
 }
 
 ui: {
