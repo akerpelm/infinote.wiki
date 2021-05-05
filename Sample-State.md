@@ -34,18 +34,31 @@ notes: {
  }
  12: {
   id: 12,
-  title: "Don't forget to register for classes.",
+  title: "REMINDER!!111"
+  body: "Don't forget to register for classes.",
   author_id: 92,
   notebook_id: 1,
   created: 'a few seconds ago'
  },
  15: {
   id: 15,
-  title: "Today's todos: Register for class, go to the gym."
+  title: "Untitled" (default value)
+  body: "Today's todos: Register for class, go to the gym. Talk to girl in 
+  chem lab."
   author_id: 92,
   notebook_id: 1
   created: '17 minutes ago'
- }
+ },
+ 28: {
+  id: 28,
+  title: "Pick a better mascot.",
+  body: "Need more compelling mascot design if president is ever going to 
+  oblige. A yellow jacket though...seriously?",
+  author_id: 12,
+  notebook_id: 4,
+  created: 'Yesterday'
+ },
+  
 
 }
 
