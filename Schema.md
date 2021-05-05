@@ -32,7 +32,7 @@
 * index on `notebook_id`
 * index on `author_id`
 
-### `notebook`
+### `notebooks`
 
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
