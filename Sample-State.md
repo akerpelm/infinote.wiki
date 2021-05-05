@@ -1,4 +1,12 @@
 ```js 
-*hi
-*hello
+{
+entities{
+	users {
+		Id: 5 {}
+
+
+}
+}
+
+
 ```
