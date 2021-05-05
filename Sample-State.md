@@ -87,6 +87,18 @@ tags: {
  name: 'important!'
  authorId: 92,
  }
+},
+taggedNotes: {
+ 1: {
+  id: 1,
+  tagId: 4,
+  noteId: 28
+ },
+ 3: {
+  id: 3,
+  tagId: 5, 
+  noteId: 28
+ }
 }
  
 
