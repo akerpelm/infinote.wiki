@@ -70,7 +70,25 @@ notebooks: {
   name: "Mascot Ideas",
   author_id: 28
  }
+},
+tags: {
+ 4: {
+  id: 4
+  name: 'sports',
+  author_id: 28
+ },
+ 5: {
+  id: 5,
+  name: 'mascot_pitches',
+  author_id: 28
+ },
+ 6: {
+ id: 6,
+ name: 'important!'
+ author_id: 92,
+ }
 }
+ 
 
 ui: {
 modal: false
