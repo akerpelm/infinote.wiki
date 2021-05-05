@@ -69,4 +69,7 @@
 | `note_id` | string | not null, indexed, foreign key | 
 | `created_at`| datetime| not null |
 | `updated_at`| datetime| not null |
- 
+* `tag_id` references `tags`
+*`note_id` references `notes`
+* index on `[:note_id], unique: true
+* index on `[:tag_id], unique: true 
