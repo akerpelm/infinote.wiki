@@ -100,13 +100,20 @@
    noteId: 28
   }
  }
+ },
+ ui: {
+  modal: false,
+  loading: true
+ },
+ session: {
+  currentUserId: 5
+ },
+ errors: {
+  createTag: ['Tag name already present.'],
+  login: ["Incorrect password"],
+  login: ["There is no account for the username or email you entered."],
+  createUser: ["This email address is already in use."],
+  createUser: ["Password is a required field."]
+ }
 }
- 
-
-ui: {
-modal: false
-
-}
-
-
 ```
