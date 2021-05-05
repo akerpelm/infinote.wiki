@@ -6,4 +6,4 @@
 
 * [Schema](https://github.com/akerpelm/infinote/wiki/Schema)
 
-* [Sample State] (http://github.com/akerpelm/infinote/wiki/Sample-State)
+* [Sample State](https://github.com/akerpelm/infinote/wiki/Sample-State)
