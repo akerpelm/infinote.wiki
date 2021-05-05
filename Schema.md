@@ -6,7 +6,7 @@
 | ----------- | ----------- | ----------- |
 | `id`| integer | not null, primary key |
 | `email`| string| not null, indexed, unique |
-| `username` | string | not null, **false**
+| `username` | string | not null: false
 | `password_digest`| string| not null |
 | `session_token`| string| not null, indexed, unique |
 | `created_at`| datetime| not null |
@@ -20,7 +20,7 @@
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
 | `id`| integer | not null, primary key |
-| `title`| string | not null, indexed, unique |
+| `title`| string | not null: false, indexed, unique |
 | `content`| string | not null, indexed, unique |
 | `author_id`| integer | not null, indexed, foreign key|
 | `notebook_id` | integer | indexed, foreign key |
