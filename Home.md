@@ -5,3 +5,5 @@
 * [MVP List](https://github.com/akerpelm/infinote/wiki/MVP-List)
 
 * [Schema](https://github.com/akerpelm/infinote/wiki/Schema)
+
+* [Sample State] (http://github.com/akerpelm/infinote/wiki/Sample-State)
