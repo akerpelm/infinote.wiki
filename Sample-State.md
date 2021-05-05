@@ -101,13 +101,16 @@
    }
   }
  },
+
  ui: {
   modal: false,
   loading: true
  },
+
  session: {
   currentUserId: 5
  },
+
  errors: {
   createTag: ['Tag name already present.'],
   login: ["Incorrect password"],
