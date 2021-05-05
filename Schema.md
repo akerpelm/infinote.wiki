@@ -59,4 +59,14 @@
 * `author_id` references `users`
 * index on `author_id, unique: true`
 * index on `name, unique: true`
+
+### `tagged_notes`
+
+|column name | data type | details |
+| ---------- | --------- | --------- |
+| `id` | integer | not null, primary key |
+| `tag_id` | string | not null, unique, indexed, foreign key |
+| `note_id` | string | not null, indexed, foreign key | 
+| `created_at`| datetime| not null |
+| `updated_at`| datetime| not null |
  
