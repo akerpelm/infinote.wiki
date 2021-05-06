@@ -18,10 +18,15 @@
 ## Logged in?
 *`/` redirects to `/notes`
 * `/notes`
+  * `notesContainer`
+    * `notesIndex`
+* `/notes/noteId`
+    * `notesIndexItem`
 
 * `/notebooks`
   * `notebooksContainer`
     * `notebooksIndex`
+      * `notebookIndexItem`
 
 * `/notebooks`
 
