@@ -2,6 +2,6 @@
 
 * Root
   * App
-   * Nav Bar
+    * Nav Bar
     * Left Nav Bar
      * Main Component
