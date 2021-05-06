@@ -10,7 +10,14 @@
 ## Logged out?
 * `/`
   * `Splash`
-* `/registration`
-  *
+* `/register`
+  *RegistrationForm
 * `/login`
+  *LoginForm
+
+## Logged in?
+* `/notes`
+
+
+
 
