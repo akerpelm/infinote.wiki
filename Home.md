@@ -9,3 +9,5 @@
 * [Sample State](https://github.com/akerpelm/infinote/wiki/Sample-State)
 
 * [Backend Routes](https://github.com/akerpelm/infinote/wiki/Backend-Routes)
+
+* [Frontend Routes](https://github.com/akerpelm/infinote/wiki/Frontend-Routes)
