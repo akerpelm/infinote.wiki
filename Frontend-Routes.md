@@ -4,4 +4,4 @@
 * * App
 * * * Nav Bar
 * * * * Left Nav Bar
-* * * * * Main Component
+ * * * * Main Component
