@@ -20,20 +20,23 @@
 * `/notes`
   * `notesContainer`
     * `notesIndex`
-  * `updateNotesContainer` - rendered along with `notesContainer` to provide the ability to edit in place. 
+  * `updateNotesFormContainer` - rendered along with `notesContainer` to provide the ability to edit in place. 
+    * `updateNotesForm`
 * `/notes/noteId`
     * `notesIndexItem` - filtered by `noteId`
 
 * `/notebooks`
   * `notebooksContainer`
     * `notebooksIndex`
-* `/notebooks/notebookId
+* `/notebooks/notebookId`
   * `notebooksContainer`
     * `notebookIndexItem` - filtered by `notebookId`
-* `/notebooks/notebookdId/noteId
-  * `notebooksContainer`
-    * `notebooksIndex`
-      * `notebookIndexItem` - filtered by `noteId`
+* `/notebooks/notebookdId/noteId`
+  * `noteContainer`
+    * `notesIndex`
+      * `notesIndexItem` - filtered by `noteId`
+  * `updateNotesFormContainer`
+    * `updateNotesForm`
 
 * `/tags`
   * `tagsContainer`
