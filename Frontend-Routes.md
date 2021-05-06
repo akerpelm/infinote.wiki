@@ -29,6 +29,8 @@
 
 note: to view all notes and have ability to edit notes.
 
+***
+
 * `/notes/:noteId`
   * `notesContainer
     * `notesIndex`
@@ -87,16 +89,11 @@ note: to view a note through the notebook id, with the ability to edit.
     * `updateNotesForm`
 
 note: to view all notes in a notebook based on a tag.
-
+***
 ### `tags`
 * `/tags`
   * `tagsContainer`
     *`tagsIndex`
 
 note: to view all tags.
-
-
-
-
-
 
