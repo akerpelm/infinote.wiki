@@ -1,4 +1,4 @@
-##Frontend Structural Hierarchy
+## Frontend Structural Hierarchy
 
 * Root
   * App
@@ -32,7 +32,7 @@
   * `notesIndexContainer`
     * `notesIndex` - filtered by `tagId`
 
-###`notebooks`
+### `notebooks`
 * `/notebooks`
   * `notebooksContainer`
     * `notebooksIndex`
@@ -63,13 +63,11 @@
   * `updateNotesFormContainer`
     * `updateNotesForm`
 
-###`tags`
+### `tags`
 * `/tags`
   * `tagsContainer`
     *`tagsIndex
   
-
-* `/notebooks`
 
 
 
