@@ -1,4 +1,4 @@
-##Frontend Structural Heirarchy
+##Frontend Structural Hierarchy
 
 * Root
   * App
@@ -8,6 +8,9 @@
   * Main
 
 ## Logged out?
-* /
-  * /login
+* `/`
+  * `Splash`
+* `/registration`
+  *
+* `/login`
 
