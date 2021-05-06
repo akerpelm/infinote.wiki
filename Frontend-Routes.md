@@ -4,4 +4,5 @@
   * App
     * Nav Bar
     * Left Nav Bar
-     * Main Component
+     * Dropdown menus, note creation
+  * Main Component
