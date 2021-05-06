@@ -16,7 +16,16 @@
   *LoginForm
 
 ## Logged in?
+*`/` redirects to `/notes`
 * `/notes`
+
+* `/notebooks`
+  * `notebooksContainer`
+    * `notebooksIndex`
+
+* `/notebooks`
+
+
 
 
 
