@@ -14,7 +14,7 @@
 
 * index on `email, unique: true`
 * index on `session_token, unique: true`
-* N.B: username not required to register (`not null: false`), but user may have the option to change username post-login.
+* N.B: username not required to register (`not null: false`), but user may have the option to add username post-login.
 ### `notes`
 
 | column name | data type | details |
