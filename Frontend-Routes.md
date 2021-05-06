@@ -28,9 +28,7 @@
     * `updateNotesForm`
 
 note: to view all notes and have ability to edit notes.
-
 ***
-
 * `/notes/:noteId`
   * `notesContainer
     * `notesIndex`
@@ -39,7 +37,7 @@ note: to view all notes and have ability to edit notes.
     * `updateNotesForm`
 
 note: to view singular note and have ability to edit note.
-
+***
 * `/notes/:tagId`
   * `notesIndexContainer`
     * `notesIndex` - filtered by `tagId`
@@ -47,14 +45,14 @@ note: to view singular note and have ability to edit note.
     * `updateNotesForm`
 
 note: to view singular note and have ability to edit note.
-
+***
 ### `notebooks`
 * `/notebooks`
   * `notebooksContainer`
     * `notebooksIndex`
 
 note: to view all notebooks
-
+***
 * `/notebooks/:notebookId`
   * `notebooksContainer`
     * `notebooksIndex`
@@ -66,7 +64,7 @@ note: to view all notebooks
       * `updateNotesForm`
 
 note: to view a notebook by id, including each individual note, and the ability to edit in place.
-
+***
 * `/notebooks/:notebookId/:noteId`
   * `notebooksContainer`
     * `notebooksIndex`
@@ -78,7 +76,7 @@ note: to view a notebook by id, including each individual note, and the ability 
     * `updateNotesForm`
 
 note: to view a note through the notebook id, with the ability to edit.
-
+***
 * `/notebooks/:notebookId/:tagId`
   * `notebooksContainer`
     * `notebooksIndex`
