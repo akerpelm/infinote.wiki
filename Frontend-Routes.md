@@ -5,4 +5,9 @@
     * Nav Bar
     * Left Nav Bar
       * Dropdown menus, note creation
-  * Main Component
+  * Main
+
+## Logged out?
+* /
+  * /login
+
