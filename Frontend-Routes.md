@@ -16,28 +16,54 @@
   *LoginForm
 
 ## Logged in?
+
+### `notes`
 *`/` redirects to `/notes`
 * `/notes`
   * `notesContainer`
     * `notesIndex`
   * `updateNotesFormContainer` - rendered along with `notesContainer` to provide the ability to edit in place. 
     * `updateNotesForm`
-* `/notes/noteId`
-    * `notesIndexItem` - filtered by `noteId`
+* `/notes/:noteId`
+  * `notesContainer
+    * `notesIndex`
+    *   `notesIndexItem` - filtered by `noteId`
+* `/notes/:tagId`
+  * `notesIndexContainer`
+    * `notesIndex` - filtered by `tagId`
 
+###`notebooks`
 * `/notebooks`
   * `notebooksContainer`
     * `notebooksIndex`
-* `/notebooks/notebookId`
+* `/notebooks/:notebookId`
   * `notebooksContainer`
-    * `notebookIndexItem` - filtered by `notebookId`
-* `/notebooks/notebookdId/noteId`
-  * `noteContainer`
+    * `notebooksIndex`
+      * `notebookIndexItem` - filtered by `notebookId`
+    * `notesContainer`
+      * `notesIndex`
+        * `notesIndexItem` - filtered by `notebookId
+    * `updateNotesFormContainer`
+      * `updateNotesForm`
+* `/notebooks/:notebookId/:noteId`
+  * `notebooksContainer`
+    * `notebooksIndex`
+      * `notebooksIndexItem
+  * `notesContainer`
     * `notesIndex`
       * `notesIndexItem` - filtered by `noteId`
   * `updateNotesFormContainer`
     * `updateNotesForm`
+* `/notebooks/:notebookId/:tagId`
+  * `notebooksContainer`
+    * `notebooksIndex`
+      * `notebooksIndexItem
+  * `notesContainer`
+    * `notesIndex` - filtered by `tagId`
+  * `updateNotesFormContainer`
+    * `updateNotesForm`
 
+###`tags`
 * `/tags`
   * `tagsContainer`
     *`tagsIndex
