@@ -1,7 +1,7 @@
 ##Frontend Structural Heirarchy
 
 * Root
-* * App
+  * App
 * * * Nav Bar
 * * * * Left Nav Bar
  * * * * Main Component
