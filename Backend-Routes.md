@@ -3,22 +3,22 @@
 
 ## API Endpoints
 
-##`users`
+## `users`
 * `POST /api/users` - create account/sign up for application.
 notes: possible interaction between users in late bonus stages of production.
 
-##`session`
+## `session`
 * `POST /api/session` - login functionality.
 * `DELETE /api/session` - logout functionality.
 
-##`notes`
+## `notes`
 * `GET /api/notes` - show all notes created by a user.
 * `GET /api/notes/:id` - show a specific note. 
 * `POST /api/notes` - create new note.
 * `PATCH /api/notes/:id` - edit/update an existing note.
 * `DELETE /api/notes/:id` - delete selected note.
 
-##`notebooks`
+## `notebooks`
 * `GET /api/notebooks` - show all notebooks created by a user.
 * `GET /api/notebooks/:id` - show specific notebook created by a user.
 * `GET /api/notebooks/:id/notes` - show all notes within a notebook.
@@ -27,7 +27,7 @@ notes: possible interaction between users in late bonus stages of production.
 * `DELETE /api/notebooks/:id` - delete selected notebook.
 notes: `GET /api/notebooks/:id/notes` may prove redundant. 
 
-##`tags`
+## `tags`
 * `GET /api/tags` - show all tags available to a user.
 * `POST /api/tags` - create a new tag.
 * `PATCH /api/tags/:id` - edit an existing tag.
