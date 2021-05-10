@@ -42,7 +42,7 @@ note: to view singular note and have ability to edit note.
 ***
 * `/notes/:tagId`
   * `notesIndexContainer`
-    * `notesIndex` - filtered by `tagId`
+    * `notesIndex`
   * `updateNotesFormContainer`
     * `updateNotesForm`
 
