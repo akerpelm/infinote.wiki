@@ -41,12 +41,13 @@ note: to view all notes and have ability to edit notes.
 note: to view singular note and have ability to edit note.
 ***
 * `/notes/:tagId`
-  * `notesIndexContainer`
+  * `notesContainer`
     * `notesIndex`
+      * `notesIndexItem`- filtered by tagId
   * `updateNotesFormContainer`
     * `updateNotesForm`
 
-note: to view singular note and have ability to edit note.
+note: to view all notes based on a tag.
 ***
 ### `notebooks`
 * `/notebooks`
@@ -79,17 +80,7 @@ note: to view a notebook by id, including each individual note, and the ability 
 
 note: to view a note through the notebook id, with the ability to edit.
 ***
-* `/notebooks/:notebookId/:tagId`
-  * `notebooksContainer`
-    * `notebooksIndex`
-      * `notebooksIndexItem
-  * `notesContainer`
-    * `notesIndex` - filtered by `tagId`
-  * `updateNotesFormContainer`
-    * `updateNotesForm`
 
-note: to view all notes in a notebook based on a tag.
-***
 ### `tags`
 * `/tags`
   * `tagsContainer`
