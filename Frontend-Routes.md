@@ -24,6 +24,8 @@
 * `/notes`
   * `notesContainer`
     * `notesIndex`
+      * `notesIndexItem` - filtered by `noteId`
+
   * `updateNotesFormContainer` - rendered along with `notesContainer` to provide the ability to edit in place. 
     * `updateNotesForm`
 
