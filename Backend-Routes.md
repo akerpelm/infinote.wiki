@@ -22,11 +22,10 @@ notes: possible interaction between users in late bonus stages of production.
 ## `notebooks`
 * `GET /api/notebooks` - show all notebooks created by a user.
 * `GET /api/notebooks/:id` - show specific notebook created by a user.
-* `GET /api/notebooks/:id/notes` - show all notes within a notebook.
 * `POST /api/notebooks` - create a new notebook.
 * `PATCH /api/notebooks/:id` - edit an existing notebook.
 * `DELETE /api/notebooks/:id` - delete selected notebook.
-notes: `GET /api/notebooks/:id/notes` may prove redundant. 
+ 
 
 ## `tags`
 * `GET /api/tags` - show all tags available to a user.
