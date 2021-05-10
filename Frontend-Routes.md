@@ -32,7 +32,7 @@
 note: to view all notes and have ability to edit notes.
 ***
 * `/notes/:noteId`
-  * `notesContainer
+  * `notesContainer`
     * `notesIndex`
       * `notesIndexItem`
   * `updateNotesFormContainer`
