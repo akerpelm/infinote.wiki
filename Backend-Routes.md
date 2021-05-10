@@ -5,6 +5,7 @@
 
 ## `users`
 * `POST /api/users` - create account/sign up for application.
+* `EDIT /api/users/:user_id` - edit account info for application.
 notes: possible interaction between users in late bonus stages of production.
 
 ## `session`
