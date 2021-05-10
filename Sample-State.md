@@ -96,7 +96,7 @@
  },
 
  errors: {
-  session: ["There is no account for the username or email you entered."],
+  session: ["There is no account for the username or email you entered."]
  }
 }
 ```
