@@ -8,84 +8,68 @@
     email: president@u.rochester.edu,
     member since: May 4th, 2021
    },
-   12: {
-    id: 12
-    username: Dean_of_Arts_and_Sciences,
-    email: dean@u.rochester.edu,
-    member since: December 1st, 2015
-   },
-   92: {
-    id: 92
-    email: igainedthefreshman15@u.rochester.edu,
-    member since: August 31st, 2020
-   },
-   23 {
-    id: 23
-    email: libraian@u.rochester.edu,
-    member since: June 1st, 2016
-   }
   },
   notes: {
    1: {
     id: 1,
     title: "Alas, we are back for yet another school year.",
     authorId: 5,
-    created: 'Two days ago'
+    dateTime: 'Two days ago'
    },
    12: {
     id: 12,
     title: "REMINDER!!111"
     body: "Don't forget to register for classes.",
-    authorId: 92,
+    authorId: 5,
     notebookId: 1,
-    created: 'a few seconds ago'
+    dateTime: 'a few seconds ago'
    },
    15: {
     id: 15,
     title: "Untitled" (default value)
     body: "Today's todos: Register for class, go to the gym. Talk to girl in 
     chem lab."
-    authorId: 92,
+    authorId: 5,
     notebookId: 1
-    created: '17 minutes ago'
+    dateTime: '17 minutes ago'
    },
    28: {
     id: 28,
     title: "Pick a better mascot.",
     body: "Need more compelling mascot design if president is ever going to 
     oblige. A yellow jacket though...seriously?",
-    authorId: 12,
+    authorId: 5,
     notebookId: 4,
-    created: 'Yesterday'
+    dateTime: 'Yesterday'
    }
   },
   notebooks: {
    2: {
     id: 2,
     name: "Things I Need to Do Freshman Year",
-    authorId: 92
+    authorId: 5
    },
    4: {
     id: 4,
     name: "Mascot Ideas",
-    authorId: 28
+    authorId: 5
    }
   },
   tags: {
    4: {
     id: 4
     name: 'sports',
-    authorId: 28
+    authorId: 5
    },
    5: {
     id: 5,
     name: 'mascot_pitches',
-    authorId: 28
+    authorId: 5
    },
    6: {
     id: 6,
     name: 'important!'
-    authorId: 92,
+    authorId: 5,
    }
   },
   taggedNotes: {
