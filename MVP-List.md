@@ -4,7 +4,7 @@ infinote is a clone of Evernote, the popular web-based note-taking platform. It 
 
 ## 2. Splash/User Auth (2 days)
 * Redirect to user homepage if already logged in, otherwise to splash page, with some information about the site as well as the ability to log in or sign up for further functionality. (user homepage + splash page)
-*Users may choose to 'demo login', or may create a fully functional username and password. Demo login serves users to navigate parts of the site that require user login. (user auth)
+* Users may choose to 'demo login', or may create a fully functional username and password. Demo login serves users to navigate parts of the site that require user login. (user auth)
 * As relates to above, logged in users may access functionalities that are not available to visitors of the site who are not logged in. (user auth)
 * Logged in users will see a user homepage providing the ability to see previous notes/ create new notes. A left sided nav bar will also be present, initially allowing users to create new notes. (user homepage)
 * Signing up requires an email and a valid password. Failure to provide either will result in specific errors. (user auth)
