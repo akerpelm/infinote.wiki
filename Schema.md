@@ -44,7 +44,7 @@
 
 * `author_id` references `users`
 * index on `author_id, unique: true`
-* index on `title`, unique: true`
+* index on `[:title, :author_id] , unique: true`
 
 ### `tags`
 
