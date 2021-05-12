@@ -43,8 +43,8 @@
 | `updated_at`| datetime| not null |
 
 * `author_id` references `users`
-* index on `author_id, unique: true`
 * index on `[:title, :author_id] , unique: true`
+* note: no need to index `author_id`, as there will only ever be one `author_id`
 
 ### `tags`
 
