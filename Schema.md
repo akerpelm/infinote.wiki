@@ -20,7 +20,7 @@
 | column name | data type | details |
 | ----------- | ----------- | ----------- |
 | `id`| integer | not null, primary key |
-| `title`| string | not null: false, indexed, unique |
+| `title`| string | indexed, unique |
 | `content`| string | not null, indexed, unique |
 | `author_id`| integer | not null, indexed, foreign key|
 | `notebook_id` | integer | indexed, foreign key |
@@ -29,6 +29,7 @@
 
 * `author_id` references `users`
 * `notebook_id` references `notebook`
+* index on `title`
 * index on `notebook_id`
 * index on `author_id`
 
