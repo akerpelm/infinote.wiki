@@ -68,7 +68,7 @@ note: to view all notebooks
 
 note: to view a notebook by id, including each individual note, and the ability to edit in place.
 ***
-* `/notebooks/:notebookId/:noteId`
+* `/notebooks/:notebookId/notes/:noteId`
   * `notebooksContainer`
     * `notebooksIndex`
       * `notebooksIndexItem
