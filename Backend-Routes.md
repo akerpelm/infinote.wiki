@@ -30,6 +30,7 @@ notes: possible interaction between users in late bonus stages of production.
 
 ## `tags`
 * `GET /api/tags` - show all tags available to a user.
+* `GET /api/tags/:tag_id` - show all notes within a tag.
 * `POST /api/tags` - create a new tag.
 * `PATCH /api/tags/:id` - edit an existing tag.
 * `DELETE /api/tags/:id` - delete selected tag.
